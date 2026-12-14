@@ -1,91 +1,11 @@
 {
- "stand": "2026-12-12T19:40:34.338Z",
+ "stand": "2026-12-14T00:55:27.730Z",
  "quelle": "https://bks.virtuagym.com/classes",
  "wochen": [
-  "2026-12-07",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-21"
  ],
  "kurse": [
-  {
-   "datum": "2026-12-07",
-   "start": "11:30",
-   "ende": "12:30",
-   "titel": "Wirbelsäulengymnastik",
-   "trainer": "Riccardo Garofano",
-   "farbe": "#FEB74D",
-   "abgesagt": false,
-   "voll": false
-  },
-  {
-   "datum": "2026-12-07",
-   "start": "20:30",
-   "ende": "21:30",
-   "titel": "Mobilitätstraining",
-   "trainer": "Vito Garofano",
-   "farbe": "#DCE673",
-   "abgesagt": false,
-   "voll": false
-  },
-  {
-   "datum": "2026-12-08",
-   "start": "09:30",
-   "ende": "10:30",
-   "titel": "Sturzprophylaxe",
-   "trainer": "Riccardo Garofano",
-   "farbe": "#BB68C8",
-   "abgesagt": false,
-   "voll": false
-  },
-  {
-   "datum": "2026-12-08",
-   "start": "19:00",
-   "ende": "20:00",
-   "titel": "Wirbelsäulengymnastik",
-   "trainer": "Vito Garofano",
-   "farbe": "#FEB74D",
-   "abgesagt": false,
-   "voll": false
-  },
-  {
-   "datum": "2026-12-09",
-   "start": "11:30",
-   "ende": "12:30",
-   "titel": "Mobilitätstraining",
-   "trainer": "Riccardo Garofano",
-   "farbe": "#DCE673",
-   "abgesagt": false,
-   "voll": false
-  },
-  {
-   "datum": "2026-12-10",
-   "start": "20:30",
-   "ende": "21:30",
-   "titel": "Ganzkörpertraining",
-   "trainer": "Vito Garofano",
-   "farbe": "#BB68C8",
-   "abgesagt": false,
-   "voll": false
-  },
-  {
-   "datum": "2026-12-11",
-   "start": "09:30",
-   "ende": "10:30",
-   "titel": "Wirbelsäulengymnastik",
-   "trainer": "Riccardo Garofano",
-   "farbe": "#FEB74D",
-   "abgesagt": false,
-   "voll": false
-  },
-  {
-   "datum": "2026-12-11",
-   "start": "19:30",
-   "ende": "20:30",
-   "titel": "Aerobic",
-   "trainer": "Vito Garofano",
-   "farbe": "#ED5D60",
-   "abgesagt": false,
-   "voll": false
-  },
   {
    "datum": "2026-12-14",
    "start": "11:30",
@@ -158,6 +78,86 @@
   },
   {
    "datum": "2026-12-18",
+   "start": "19:30",
+   "ende": "20:30",
+   "titel": "Aerobic",
+   "trainer": "Vito Garofano",
+   "farbe": "#ED5D60",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-21",
+   "start": "11:30",
+   "ende": "12:30",
+   "titel": "Wirbelsäulengymnastik",
+   "trainer": "Riccardo Garofano",
+   "farbe": "#FEB74D",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-21",
+   "start": "20:30",
+   "ende": "21:30",
+   "titel": "Mobilitätstraining",
+   "trainer": "Vito Garofano",
+   "farbe": "#DCE673",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-22",
+   "start": "09:30",
+   "ende": "10:30",
+   "titel": "Sturzprophylaxe",
+   "trainer": "Riccardo Garofano",
+   "farbe": "#BB68C8",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-22",
+   "start": "19:00",
+   "ende": "20:00",
+   "titel": "Wirbelsäulengymnastik",
+   "trainer": "Vito Garofano",
+   "farbe": "#FEB74D",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-23",
+   "start": "11:30",
+   "ende": "12:30",
+   "titel": "Mobilitätstraining",
+   "trainer": "Riccardo Garofano",
+   "farbe": "#DCE673",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-24",
+   "start": "20:30",
+   "ende": "21:30",
+   "titel": "Ganzkörpertraining",
+   "trainer": "Vito Garofano",
+   "farbe": "#BB68C8",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-25",
+   "start": "09:30",
+   "ende": "10:30",
+   "titel": "Wirbelsäulengymnastik",
+   "trainer": "Riccardo Garofano",
+   "farbe": "#FEB74D",
+   "abgesagt": false,
+   "voll": false
+  },
+  {
+   "datum": "2026-12-25",
    "start": "19:30",
    "ende": "20:30",
    "titel": "Aerobic",
